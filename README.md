@@ -11,35 +11,41 @@
 
 <div align="center"><samp>A personal archive of completed courses, technical certifications, hackathons and activities. Entries link to their certificate documents where available.</samp></div>
 
-## Contents
 
-- [Courses and Certifications](#courses-and-certifications)
-  - [Cisco](#cisco)
-  - [IIT Madras](#iit-madras)
-  - [Infosys](#infosys)
-  - [Microsoft](#microsoft)
-  - [Udemy](#udemy)
-- [Hackathons and Activities](#hackathons-and-activities)
-  - [Hackathons](#hackathons)
-  - [Activities](#activities)
-- [Other Documents](#other-documents)
-- [Repository Structure](#repository-structure)
+---
 
-## Courses and Certifications
+<div align="center"><samp><b>Contents</b></samp></div>
 
-### Cisco
+- <samp>[Courses and Certifications](#courses-and-certifications)</samp>
+  - <samp>[Cisco](#cisco)</samp>
+  - <samp>[IIT Madras](#iit-madras)</samp>
+  - <samp>[Infosys](#infosys)</samp>
+  - <samp>[Microsoft](#microsoft)</samp>
+  - <samp>[Udemy](#udemy)</samp>
+- <samp>[Hackathons and Activities](#hackathons-and-activities)</samp>
+  - <samp>[Hackathons](#hackathons)</samp>
+  - <samp>[Activities](#activities)</samp>
+- <samp>[Other Documents](#other-documents)</samp>
+- <samp>[Repository Structure](#repository-structure)</samp>
+
+
+---
+
+<div align="center"><samp><b>Courses and Certifications</b></samp></div>
+
+<div align="center"><samp><b>Cisco</b></samp></div>
 
 | Certificate | Issued by |
 |---|---|
 | [Introduction to Modern AI](Cisco/Introduction%20to%20Modern%20AI.pdf) | Cisco Networking Academy, via CHRIST University |
 
-### IIT Madras
+<div align="center"><samp><b>IIT Madras</b></samp></div>
 
 | Certificate | Issued by |
 |---|---|
 | [Introduction to Data Science and AI](IIT%20Madras/Introduction%20to%20Data%20Science%20and%20AI.pdf) | Centre for Outreach and Digital Education, IIT Madras |
 
-### Infosys
+<div align="center"><samp><b>Infosys</b></samp></div>
 
 | Certificate | Issued by |
 |---|---|
@@ -51,35 +57,41 @@
 | [Programming Fundamentals Using Python - Part 2](Infosys/Programming%20Fundamentals%20Using%20Python%20-%20Part%202.pdf) | Infosys |
 | [Software Engineering and Agile Software Development](Infosys/Software%20Engineering%20and%20Agile%20Software%20Development.pdf) | Infosys |
 
-### Microsoft
+<div align="center"><samp><b>Microsoft</b></samp></div>
 
 | Certificate | Issued by |
 |---|---|
 | [Azure AI Fundamentals](Microsoft/Azure%20AI%20Fundamentals.pdf) | Microsoft, via Certiport |
 
-### Udemy
+<div align="center"><samp><b>Udemy</b></samp></div>
 
 | Certificate | Issued by |
 |---|---|
 | [Extended Realities - AR and VR](Udemy/Extended%20Realities%20-%20AR%20and%20VR.pdf) | Udemy |
 
-## Hackathons and Activities
 
-### Hackathons
+---
+
+<div align="center"><samp><b>Hackathons and Activities</b></samp></div>
+
+<div align="center"><samp><b>Hackathons</b></samp></div>
 
 | Event | Certificate | Organised by |
 |---|---|---|
 | [Adobe University Hackathon](Hackathons/Adobe%20University%20Hackathon.pdf) | Participation | Adobe |
 | [InHack Hackathon - Media Meet 2026](Hackathons/InHack%20Hackathon%20-%20Media%20Meet%202026.pdf) | Participation | Department of Media Studies, CHRIST University |
 
-### Activities
+<div align="center"><samp><b>Activities</b></samp></div>
 
 | Event | Certificate | Organised by |
 |---|---|---|
 | [ICETech 2025 - Engineers' Day Project Exhibition](Activities/ICETech%202025%20-%20Engineers%20Day%20Project%20Exhibition.pdf) | Participation | School of Engineering and Technology & School of Architecture, CHRIST University |
 | [Bengaluru Urban Ecological Restoration Mission - Plantation Drive](Activities/Bengaluru%20Urban%20Ecological%20Restoration%20Mission%20-%20Plantation%20Drive.pdf) | Appreciation | Bangalore Development Authority, Government of Karnataka |
 
-## Other Documents
+
+---
+
+<div align="center"><samp><b>Other Documents</b></samp></div>
 
 | Document | Location |
 |---|---|
@@ -87,7 +99,10 @@
 
 <samp>The `Internship/` folder is reserved for internship certificates and is currently empty.</samp>
 
-## Repository Structure
+
+---
+
+<div align="center"><samp><b>Repository Structure</b></samp></div>
 
 ```text
 Certificates/
@@ -103,7 +118,10 @@ Certificates/
 └── README.md
 ```
 
-## Author
+
+---
+
+<div align="center"><samp><b>Author</b></samp></div>
 
 <div align="center">
 
