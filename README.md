@@ -79,7 +79,9 @@
 | Event | Certificate | Organised by |
 |---|---|---|
 | [Adobe University Hackathon](Hackathons/Adobe%20University%20Hackathon.pdf) | Participation | Adobe |
+| [CodeTitans India 2026](Hackathons/CodeTitans%20India%202026.pdf) | Merit - National Finalist (14th place) | WeCode Coders |
 | [InHack Hackathon - Media Meet 2026](Hackathons/InHack%20Hackathon%20-%20Media%20Meet%202026.pdf) | Participation | Department of Media Studies, CHRIST University |
+| [Kurukshetra 2026 - Robo Line Follower](Hackathons/Kurukshetra%202026%20-%20Robo%20Line%20Follower.pdf) | Participation | School of Mechatronics Engineering, Symbiosis Skills and Professional University |
 
 <div align="center"><samp><b>Activities</b></samp></div>
 
