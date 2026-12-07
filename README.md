@@ -79,9 +79,13 @@
 | Event | Certificate | Organised by |
 |---|---|---|
 | [Adobe University Hackathon](Hackathons/Adobe%20University%20Hackathon.pdf) | Participation | Adobe |
+| [CodeNova India 2026 - National Hackathon](Hackathons/CodeNova%20India%202026%20-%20National%20Hackathon.pdf) | Participation | WeCode Coders |
+| [CodePuneThinkers Hackathon - Hack With Pune](Hackathons/CodePuneThinkers%20Hackathon%20-%20Hack%20With%20Pune.pdf) | Participation | HackWithPune |
 | [CodeTitans India 2026](Hackathons/CodeTitans%20India%202026.pdf) | Merit - National Finalist (14th place) | WeCode Coders |
+| [CodeZen India 2026 - National Hackathon](Hackathons/CodeZen%20India%202026%20-%20National%20Hackathon.pdf) | Participation | WeCode Coders |
 | [InHack Hackathon - Media Meet 2026](Hackathons/InHack%20Hackathon%20-%20Media%20Meet%202026.pdf) | Participation | Department of Media Studies, CHRIST University |
 | [Kurukshetra 2026 - Robo Line Follower](Hackathons/Kurukshetra%202026%20-%20Robo%20Line%20Follower.pdf) | Participation | School of Mechatronics Engineering, Symbiosis Skills and Professional University |
+| [NextGen AI Hackathon](Hackathons/NextGen%20AI%20Hackathon.pdf) | Participation | Product Space |
 
 <div align="center"><samp><b>Activities</b></samp></div>
 
