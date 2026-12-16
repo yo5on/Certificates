@@ -63,6 +63,12 @@
 |---|---|
 | [Azure AI Fundamentals](Microsoft/Azure%20AI%20Fundamentals.pdf) | Microsoft, via Certiport |
 
+<div align="center"><samp><b>AnkerCloud</b></samp></div>
+
+| Certificate | Issued by |
+|---|---|
+| [Deep Dive into Agentic AI: Gemini Enterprise](AnkerCloud/Deep%20Dive%20into%20Agentic%20AI%20-%20Gemini%20Enterprise.pdf) | AnkerCloud |
+
 <div align="center"><samp><b>Udemy</b></samp></div>
 
 | Certificate | Issued by |
